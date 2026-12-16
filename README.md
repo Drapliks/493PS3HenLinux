@@ -4,7 +4,7 @@
 
 A script for installing PS3HEN (v4.93).  
 The original version was made for Windows, which is not approved here, so I rewrote it for Linux.  
-Tested and works reliably — I personally installed HEN on my own PS3 using this exact script.
+Tested and works reliably - I personally installed HEN on my own PS3 using this exact script.
 
 ## 📖 How to use
 
