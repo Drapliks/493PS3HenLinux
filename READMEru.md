@@ -1,15 +1,24 @@
-# 493PS3HenLinux
+<h1 align="center">493PS3HenLinux</h1>
+<p align="center">
+  <img src="Preview.png" alt="493PS3HenLinux Preview" width="650">
+</p>
+<p align="center">
+<p align="center">
+  <a href="README.md">English</a> | <b>Русский</b>
+</p>
 
-[English](README.md) | **Русский**
 
-Скрипт для прошивки PS3 (PS3HEN 4.93).  
-Оригинал был сделан под Windows, что не одобряется, так что мною он был переписан под Linux.  
-Работает исправно, прошивал свою PS3 как раз таким образом.
+<p align="center">
+  Скрипт для прошивки PS3 (PS3HEN 4.93).<br>
+  Оригинал был сделан под Windows, что не одобряется, так что мною он был переписан под Linux.<br>
+  Работает исправно, прошивал свою PS3 как раз таким образом.
+</p>
+
 
 ## 📖 Инструкция по использованию
 
 1. **Установить [Wine](https://winehq.org):**  
-   Например, для дистрибутивов на базе Arch Linux:
+   К примеру, для Arch Linux based
    ```bash
    sudo pacman -S wine
    ```
