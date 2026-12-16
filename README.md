@@ -1,13 +1,17 @@
-# 493PS3HenLinux
+<h1 align="center">493PS3HenLinux</h1>
 <p align="center">
   <img src="Preview.png" alt="493PS3HenLinux Preview" width="650">
 </p>
+<p align="center">
+  <b>English</b> | <a href="READMEru.md">Русский</a>
+</p>
 
-**English** | [Русский](READMEru.md)
 
-A script for installing PS3HEN (v4.93).  
-The original version was made for Windows, which is not approved here, so I rewrote it for Linux.  
-Tested and works reliably - I personally installed HEN on my own PS3 using this exact script.
+<p align="center">
+  A script for installing PS3HEN (v4.93).<br>
+  The original version was made for Windows, which is not approved here, so I rewrote it for Linux.<br>
+  Tested and works reliably - I personally installed HEN on my own PS3 using this exact script.
+</p>
 
 ## 📖 How to use
 
