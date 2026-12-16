@@ -1,4 +1,7 @@
 # 493PS3HenLinux
+<p align="center">
+  <img src="Preview.png" alt="493PS3HenLinux Preview" width="650">
+</p>
 
 **English** | [Русский](READMEru.md)
 
